@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Minh Vu 👋
 
-<!--
-**MinhVu27-CS/MinhVu27-CS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at UTSA focused on backend systems, algorithms, and secure Java application development.
 
-Here are some ideas to get you started:
+I enjoy building structured, object-oriented applications that emphasize clean architecture, role-based access control, and data processing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Focus
+- Java (OOP, Data Structures, Algorithms)
+- SQL & Data Analysis
+- File I/O & CSV Parsing
+- Role-Based Access Control (RBAC)
+- System Design Fundamentals
+
+## Current Goals
+- Strengthening backend development skills
+- Building scalable Java applications
+- Expanding into cloud and API development
+
+📫 Connect with me: [LinkedIn](https://www.linkedin.com/in/vuminhn/)
